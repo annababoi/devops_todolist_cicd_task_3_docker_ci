@@ -58,7 +58,7 @@ jobs:
           path: .
 
   docker-ci:
-    name: Build Docker Image
+    name: Build and Push Docker Image
     needs: ['python-ci']
     if: github.ref_name == 'main'
     runs-on: ubuntu-latest
